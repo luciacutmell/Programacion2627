@@ -1,6 +1,6 @@
 package ud3.ListadoEj3;
 
-public class Ej9_ {
+public class Ej9_menos30y30 {
 
 	public static void main(String[] args) {
 //		Obtener un listado de todos los números del -30 al 30.  
@@ -19,6 +19,15 @@ public class Ej9_ {
 //		11
 //		12
 //		13
+		for (int i = -30; i <= 30; i++) {
+			if (i >= 0 && i <= 8) {
+				if (i % 2 == 0) {
+					System.out.println(i);
+				}
+			} else {
+				System.out.println(i);
+			}
+		}
 	}
 
 }
