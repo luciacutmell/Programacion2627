@@ -14,23 +14,23 @@ public class Ej3_secuencia {
 
 		Scanner entrada = new Scanner(System.in);
 
-		System.out.print("Indícame el valor inicial (V): ");
+		System.out.print("Indicame el valor inicial V: ");
 		int v = entrada.nextInt();
 
-		System.out.print("Indícame el incremento (I): ");
-		int inc = entrada.nextInt();
+		System.out.print("Indicame el incremento: ");
+		int incremento = entrada.nextInt();
 
-		System.out.print("Indícame cuántos valores crear (N): ");
-		int n = entrada.nextInt();
+		System.out.print("Indicame cuántos valores crear: ");
+		int valores = entrada.nextInt();
 
-		int secuencia[] = new int[n];
+		int secuencia[] = new int[valores];
 
-		// Rellenar la secuencia
+		// Rellenar 
 		for (int i = 0; i < secuencia.length; i++) {
-			secuencia[i] = v + i * inc;
+			secuencia[i] = v + incremento * i;
 		}
 
-		// Mostrar la secuencia
+		// Mostrar
 		System.out.println("La secuencia es:");
 		for (int i = 0; i < secuencia.length; i++) {
 			System.out.print(secuencia[i] + " ");

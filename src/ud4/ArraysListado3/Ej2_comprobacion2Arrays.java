@@ -10,27 +10,26 @@ public class Ej2_comprobacion2Arrays {
 
 		Scanner entrada = new Scanner(System.in);
 
-		int tamanio = 5;
-		int array1[] = new int[tamanio];
-		int array2[] = new int[tamanio];
+		int array1[] = new int[5];
+		int array2[] = new int[5];
 
-		// Rellenar el primer array
-		System.out.println("Primer array:");
+		boolean iguales = true;
+
+		// primer array
+		System.out.println("Primer Array:");
 		for (int i = 0; i < array1.length; i++) {
-			System.out.print("Indícame el valor " + (i + 1) + ": ");
+			System.out.print("Indicame el valor " + (i + 1) + ": ");
 			array1[i] = entrada.nextInt();
 		}
 
-		// Rellenar el segundo array
-		System.out.println("Segundo array:");
+		// segundo array
+		System.out.println("Segundo Array:");
 		for (int i = 0; i < array2.length; i++) {
-			System.out.print("Indícame el valor " + (i + 1) + ": ");
+			System.out.print("Indicame el valor " + (i + 1) + ": ");
 			array2[i] = entrada.nextInt();
 		}
 
-		// Comparar posición a posición
-		boolean iguales = true;
-
+		// comparar
 		if (array1.length != array2.length) {
 			iguales = false;
 		} else {
@@ -41,10 +40,10 @@ public class Ej2_comprobacion2Arrays {
 			}
 		}
 
-		if (iguales) {
-			System.out.println("Los dos arrays son iguales.");
+		if (!iguales) {
+			System.out.println("Los dos arrays son distintos");
 		} else {
-			System.out.println("Los dos arrays son distintos.");
+			System.out.println("Los dos arrays son iguales");
 		}
 
 		entrada.close();
