@@ -7,7 +7,7 @@ public class Ej4_ {
 		// (fila y columna).
 
 		int[][] numeros = new int[4][3];
-		int max = 0, min = 0;
+		int max = 0, min = 100;
 
 		// recorre filas
 		for (int i = 0; i < numeros.length; i++) {
