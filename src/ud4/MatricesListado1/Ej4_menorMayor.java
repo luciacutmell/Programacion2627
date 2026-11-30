@@ -1,6 +1,6 @@
 package ud4.MatricesListado1;
 
-public class Ej4_ {
+public class Ej4_menorMayor {
 
 	public static void main(String[] args) {
 		// 4. Encuentra el mayor y el menor valor de la matriz, indicando su posición
