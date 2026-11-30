@@ -2,7 +2,7 @@ package ud3.ListadoEj2;
 
 import java.util.Scanner;
 
-public class Eje10 {
+public class Eje10_sumaImpares_pares {
 
 	public static void main(String[] args) {
 		

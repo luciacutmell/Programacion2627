@@ -21,7 +21,7 @@ public class Ej2_matriz5x5 {
 		for (int i = 0; i < numeros.length; i++) {
 
 			for (int j = 0; j < numeros[0].length; j++) {
-				System.out.print(numeros[i][j] + "\t");
+				System.out.print(numeros[i][j]+" ");
 
 			}
 			System.out.println();
