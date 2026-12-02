@@ -27,6 +27,7 @@ public class Ej5_media {
 				suma = suma + numeros[i][j];
 				media=suma/(fila*columna);
 			}
+			
 
 		}
 		

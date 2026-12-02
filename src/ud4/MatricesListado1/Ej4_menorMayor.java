@@ -7,7 +7,8 @@ public class Ej4_menorMayor {
 		// (fila y columna).
 
 		int[][] numeros = new int[4][3];
-		int max = 0, min = 100;
+		int max = numeros[0][0];
+		int min = numeros[0][0];
 
 		// recorre filas
 		for (int i = 0; i < numeros.length; i++) {

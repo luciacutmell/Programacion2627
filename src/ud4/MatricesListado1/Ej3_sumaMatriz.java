@@ -22,14 +22,20 @@ public class Ej3_sumaMatriz {
 
 			// se recorre columna
 			for (int j = 0; j < numeros[0].length; j++) {
-				numeros[i][j] = entrada.nextInt();
+				numeros[i][j] = (int) (1 + Math.random() * (100 - 1 + 1));
 				suma = suma + numeros[i][j];
 			}
 
+			for (int x = 0; x < numeros.length; x++) {
+				for (int j = 0; j < numeros[0].length; j++) {
+					System.out.print(" "+numeros[x][j]);
+				}
+				System.out.println();
+			}
 		}
-		
+
 		System.out.println(suma);
-		
+
 		entrada.close();
 	}
 
