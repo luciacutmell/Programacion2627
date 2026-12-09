@@ -12,19 +12,16 @@ public class Ej3_ {
 		int array[][] = new int[2][3];
 
 		for (int i = 0; i < array.length; i++) {
-			for (int x = 0; x < array.length; x++) {
-				array[i][x] = x+1;
+			for (int x = 0; x < array[0].length; x++) {
+				array[i][x] = i + 1;
 			}
-			
-		}
 
+		}
 		for (int i = 0; i < array.length; i++) {
-			for (int x = 0; x < array.length; x++) {
+			for (int x = 0; x < array[0].length; x++) {
 				System.out.println(array[i][x]);
 			}
-			System.out.println();
 		}
-
 	}
 
 }
