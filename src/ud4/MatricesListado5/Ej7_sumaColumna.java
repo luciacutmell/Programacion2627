@@ -1,4 +1,4 @@
-package ud4.MatricesListado1;
+package ud4.MatricesListado5;
 
 public class Ej7_sumaColumna {
 
